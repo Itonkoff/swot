@@ -776,7 +776,6 @@ kbtc.edu.mm
 kmd.edu.mm
 tutaunggyi.edu.mm
 ucsdawei.edu.mm
-ucsy.edu.mm
 uit.edu.mm
 uy.edu.mm
 khugjil.edu.mn
@@ -1567,3 +1566,19 @@ udb.edu.sv
 vut.cz
 kmu.kr
 ulatina.net
+std-zuj.edu.jo
+pup.edu.ph
+ub.edu.ph
+bartin.edu.tr
+ptit.edu.vn
+uach.cl
+sw-ms.gne.go.kr
+aepap.edu.pt
+gcu.ac.kr
+istitutofreud.it
+epu.edu.vn
+sonatech.ac.in
+itpln.ac.id
+um.ac.id
+ksu.edu.sa
+itcancun.edu.mx
